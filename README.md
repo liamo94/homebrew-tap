@@ -3,8 +3,13 @@
 Homebrew casks for [pockagent](https://github.com/liamo94/pockagent), a macOS menu bar chat app.
 
 ```sh
-brew install --cask liamo94/tap/pockagent
+brew tap liamo94/tap
+brew trust --cask liamo94/tap/pockagent
+brew install --cask pockagent
 ```
+
+Homebrew only loads casks from taps outside its own once you trust them. `brew trust` trusts this
+one cask, not everything in the tap.
 
 pockagent needs macOS 15 or later on Apple silicon.
 
