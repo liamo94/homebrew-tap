@@ -1,6 +1,6 @@
 cask "pockagent" do
-  version "0.9.6"
-  sha256 "8f6dc828c90d61df1292c6ccd48533c18bfca7bfb22a17a57b7cb6878005f3e5"
+  version "0.9.7"
+  sha256 "3ef62a8f861924dc2504bac620e691fb027d22a4e2ee319d182d7d616a60e373"
 
   url "https://github.com/liamo94/pockagent/releases/download/v#{version}/pockagent-#{version}-arm64-mac.zip"
   name "pockagent"
